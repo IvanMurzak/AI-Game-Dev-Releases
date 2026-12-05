@@ -1,12 +1,14 @@
 {
-  "committed_at": 1796347001,
+  "committed_at": 1796498579,
   "last_added": [
-    "v0.36.1/AI.Game.Dev-0.36.1-x86_64.AppImage",
-    "v0.36.1/AI.Game.Dev-0.36.1-amd64.deb",
-    "v0.36.1/latest.yml",
-    "v0.36.1/latest-mac.yml",
-    "v0.36.1/latest-linux.yml",
-    "v0.36.1 latest"
+    "v0.37.0/AI.Game.Dev-0.37.0-mac.zip",
+    "v0.37.0/AI.Game.Dev-0.37.0-arm64-mac.zip",
+    "v0.37.0/AI.Game.Dev-0.37.0.dmg",
+    "v0.37.0/AI.Game.Dev-0.37.0-arm64.dmg",
+    "v0.37.0/AI.Game.Dev-0.37.0-x86_64.AppImage",
+    "v0.37.0/AI.Game.Dev-0.37.0-amd64.deb"
   ],
-  "last_removed": []
+  "last_removed": [
+    "v0.34.0"
+  ]
 }
