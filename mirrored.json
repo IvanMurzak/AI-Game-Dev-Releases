@@ -1,10 +1,7 @@
 {
-  "committed_at": 1796780736,
+  "committed_at": 1796780905,
   "last_added": [
-    "v0.38.1/AI.Game.Dev-0.38.1-x86_64.AppImage",
-    "v0.38.1/AI.Game.Dev-0.38.1-amd64.deb"
+    "v0.38.1/AI.Game.Dev.Setup.0.38.1.exe"
   ],
-  "last_removed": [
-    "v0.35.0"
-  ]
+  "last_removed": []
 }
