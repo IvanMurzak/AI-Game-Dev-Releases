@@ -1,10 +1,11 @@
 {
-  "committed_at": 1797545363,
+  "committed_at": 1797545512,
   "last_added": [
-    "v0.40.1/AI.Game.Dev-0.40.1-mac.zip",
-    "v0.40.1/AI.Game.Dev-0.40.1-arm64-mac.zip",
-    "v0.40.1/AI.Game.Dev-0.40.1.dmg",
-    "v0.40.1/AI.Game.Dev-0.40.1-arm64.dmg"
+    "v0.40.1/AI.Game.Dev.Setup.0.40.1.exe",
+    "v0.40.1/latest.yml",
+    "v0.40.1/latest-mac.yml",
+    "v0.40.1/latest-linux.yml",
+    "v0.40.1 latest"
   ],
   "last_removed": []
 }
