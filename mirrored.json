@@ -1,10 +1,10 @@
 {
-  "committed_at": 1798821792,
+  "committed_at": 1798822061,
   "last_added": [
-    "v0.41.0/AI.Game.Dev-0.41.0-x86_64.AppImage",
-    "v0.41.0/AI.Game.Dev-0.41.0-amd64.deb"
+    "v0.41.0/AI.Game.Dev-0.41.0-mac.zip",
+    "v0.41.0/AI.Game.Dev-0.41.0-arm64-mac.zip",
+    "v0.41.0/AI.Game.Dev-0.41.0.dmg",
+    "v0.41.0/AI.Game.Dev-0.41.0-arm64.dmg"
   ],
-  "last_removed": [
-    "v0.38.1"
-  ]
+  "last_removed": []
 }
